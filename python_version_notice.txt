@@ -1,0 +1,2 @@
+The original Python version of the game has been moved to the 'wildshade' git submodule.
+To run the Python version, please refer to the README in the 'wildshade' directory.

@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary: #6bfb9a;
+  --color-on-primary: #00391c;
+  --color-primary-container: #00522c;
+  --color-on-primary-container: #87f8b4;
+
+  --color-secondary: #d8c3b4;
+  --color-on-secondary: #3c2e24;
+  --color-secondary-container: #544439;
+  --color-on-secondary-container: #f5dfd0;
+
+  --color-tertiary: #b1ccc1;
+  --color-on-tertiary: #1d352e;
+  --color-tertiary-container: #334c44;
+  --color-on-tertiary-container: #cde9dd;
+
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-error-container: #93000a;
+  --color-on-error-container: #ffdad6;
+
+  --color-background: #0e150f;
+  --color-on-background: #dee5de;
+
+  --color-surface: #0e150f;
+  --color-on-surface: #dee5de;
+  --color-surface-variant: #404941;
+  --color-on-surface-variant: #bfc9be;
+
+  --color-outline: #8a9389;
+  --color-outline-variant: #404941;
+
+  --color-surface-lowest: #09100a;
+  --color-surface-low: #171d17;
+  --color-surface-container: #1b211b;
+  --color-surface-high: #252b25;
+  --color-surface-highest: #303630;
+
+  --radius-none: 0px;
+}
+
+@layer base {
+  html, body {
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    font-family: var(--font-sans);
+    margin: 0;
+    padding: 0;
+  }
+
+  * {
+    border-radius: 0 !important;
+    border-color: rgba(255, 255, 255, 0.07);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-container text-on-primary-container font-bold px-4 py-2 hover:brightness-110 active:brightness-90 transition-all duration-75;
+  }
+
+  .btn-secondary {
+    @apply border border-primary text-primary font-semibold px-4 py-2 hover:bg-primary/10 active:brightness-90 transition-all duration-75;
+  }
+
+  .btn-ghost {
+    @apply text-on-surface px-4 py-2 hover:bg-on-surface/5 transition-all duration-75;
+  }
+
+  .btn-danger {
+    @apply bg-error-container text-on-error-container font-bold px-4 py-2 hover:brightness-110 active:brightness-90 transition-all duration-75;
+  }
+
+  .card {
+    @apply bg-surface-container border border-white/5 p-4 transition-all duration-150 hover:border-primary hover:bg-surface-high;
+  }
+
+  .input-field {
+    @apply bg-surface-container border border-outline-variant text-on-surface px-3 py-2 focus:border-primary focus:outline-none transition-all duration-75;
+  }
+}

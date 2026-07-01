@@ -1,0 +1,3 @@
+[submodule "wildshade"]
+	path = wildshade
+	url = https://github.com/indra87g/wildshade
